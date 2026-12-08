@@ -6,7 +6,7 @@ Desktop version of the [Browser version](http://store.usbong.ph/server/calc/calc
 
 <img src="https://github.com/usbong/calc-nw/blob/main/screenshots/usbongCalcNw20261208T1153.png" width="60%" height="60%">
 
-## Lubuntu 20.04 LTS OS
+## Lubuntu 20.04 LTS OS (uses a smaller window than Windows')
 
 <img src="https://github.com/usbong/calc-nw/blob/main/screenshots/usbongCalcNwLubuntu20Dot4-20261208T1218.png" width="60%" height="60%">
 
@@ -20,9 +20,12 @@ Desktop version of the [Browser version](http://store.usbong.ph/server/calc/calc
 
 4) Extract the zip file. 
 
-5) Transfer the contents of the `nwjs-sdk-v` folder to its `NW.js SDK` equivalent whose `v` in `nwjs-sdk-v` would indicate its version. As of this writing, we've tested the following to work successfully: `nwjs-sdk-v0.121.0-win-x64.zip`
+5) Transfer the contents of the `nwjs-sdk-v` folder to its `NW.js SDK` equivalent whose `v` in `nwjs-sdk-v` would indicate its version. As of this writing, we've tested the following to work successfully: `nwjs-sdk-v0.121.0-win-x64.zip` and `nwjs-sdk-v0.121.0-linux-x64.tar.gz`
 
-6) Inside the `NW.js SDK`'s `nwjs-sdk-v` folder on Windows: run `nw.exe`
+6) Inside the `NW.js SDK`'s `nwjs-sdk-v` folder:
+> On Windows, run `nw.exe`
+
+> On Linux via the Terminal, `./nw` 
 
 # Helpful Resources
 
