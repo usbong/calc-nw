@@ -27,6 +27,16 @@ Desktop version of the [Browser version](http://store.usbong.ph/server/calc/calc
 
 > On Linux via the Terminal, `./nw` 
 
+# Additional Note
+
+We've also tested the app to run on Windows 7 Ultimate using `nwjs-sdk-v0.72.0-win-x64`, an earlier version of `NW.js`, as advised by Google AI:
+
+> NW.js v0.72.0 is the last official version that supports Windows 7.
+
+https://dl.nwjs.io/v0.72.0/
+
+<img src="https://github.com/usbong/calc-nw/blob/main/screenshots/nwUsbongCalcWin7UltimateV20261208.png" width="60%" height="60%">
+
 # Helpful Resources
 
 1) https://github.com/usbong/game-off-2026-nw
