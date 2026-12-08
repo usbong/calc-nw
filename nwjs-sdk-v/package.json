@@ -11,6 +11,7 @@
     "position": "center",
     "frame": true,
 	"fullscreen": false,
-	"resizable": false
+	"resizable": false,
+	"icon": "html_application/assets/images/calcalphaicon3.png"
   }
 }
