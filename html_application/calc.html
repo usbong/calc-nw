@@ -11,13 +11,15 @@
 ' @company: USBONG
 ' @author: SYSON, MICHAEL B.
 ' @date created: 20221214
-' @date updated: 20260612; from 20260608
+' @date updated: 20261208; from 20260612
 ' @website: www.usbong.ph
 '
 ' References: 
-' 1) GitHub itch.io Game Off 2021, 2022, 2023, 2024, 2025
+' 1) GitHub itch.io Game Off 2021, 2022, 2023, 2024, 2025, 2026
 '
 ' 2) Lenovo Tablet K1
+'
+' 3) https://nwjs.io/downloads/; last accessed: 20261208
 '
 '*/
 -->
@@ -39,8 +41,8 @@
             font-family: Arial;
 			font-size: 11pt;
 			
-			width: 50%;
-			height: 50%;
+			width: 100%;
+			height: 100%;
 
 			background-color: black; /*white; transparent*/
 			border: none;
@@ -53,7 +55,8 @@
 			user-select: none; /* Standard syntax */
 
 			/* added by Mike, 20260518; from 20260512 */
-			transform: scale(2.0);
+
+			transform: scale(1);
 			transform-origin: top left;
 
 			/* added by Mike, 20221119 */
@@ -434,7 +437,7 @@
 		answerInput.value="";
 		
 		//alert(navigator.userAgent);
-				
+/*				
 		if (/Mobile|Android|webOS|iPhone|iPad|iPod|AppleWebKit|BlackBerry|BB|PlayBook|IEMobile|Windows Phone|Kindle|Silk|Opera Mini/i.test(navigator.userAgent)) {
 
 			//alert("detected: Mobile Browser!");
@@ -453,12 +456,10 @@
 					//added by Mike, 20260522
 					answerInput.style.width = "280px";
 
-/*					
 					//reference; Google AI Overview
 					//push elements to the right
-					document.body.style.marginLeft = "auto";
-					document.body.style.marginRight = "0";
-*/
+					////document.body.style.marginLeft = "auto";
+					////document.body.style.marginRight = "0";
 				}
 				else {
 					document.body.style.transform = "scale(0.8)";
@@ -487,6 +488,7 @@
 			document.body.style.width = "100%";
 			document.body.style.height = "100%";
 		}
+*/
 		
 		//added by Mike, 20260515
 		initKeyboardInput();
