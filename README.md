@@ -2,7 +2,13 @@
 
 Desktop version of the [Browser version](http://store.usbong.ph/server/calc/calc.html): 
 
+## Windows 11 Pro OS
+
 <img src="https://github.com/usbong/calc-nw/blob/main/screenshots/usbongCalcNw20261208T1153.png" width="60%" height="60%">
+
+## Lubuntu 20.04 LTS OS
+
+<img src="https://github.com/usbong/calc-nw/blob/main/screenshots/usbongCalcNwLubuntu20Dot4-20261208T1218.png" width="60%" height="60%">
 
 # Installation
 
