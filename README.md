@@ -55,6 +55,8 @@ A low-spec Windows 7 Ultimate 32-bit OS with the following details could also ru
 
 <img src="https://github.com/usbong/calc-nw/blob/main/screenshots/nwUsbongCalcWithTaskManagerAbout114MBMemoryUsed20261209.png" width="100%" height="100%">
 
+This is why we need to open these applications early, because once opened, we can do things like create new tabs much more quickly. They are part of the productivity apps that we use together with the [Usbong KMS](https://github.com/usbong/kms) at the Marikina Orthopedic Specialty Clinic.
+
 # Helpful Resources
 
 1) https://github.com/usbong/game-off-2026-nw
