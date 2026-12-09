@@ -2,6 +2,10 @@
 
 Desktop version of the [Browser version](http://store.usbong.ph/server/calc/calc.html): 
 
+We've since increased the width and height dimensions to 1.25x!!
+
+##
+
 ## Windows 11 Pro OS
 
 <img src="https://github.com/usbong/calc-nw/blob/main/screenshots/usbongCalcNw20261208T1153.png" width="60%" height="60%">
@@ -9,6 +13,10 @@ Desktop version of the [Browser version](http://store.usbong.ph/server/calc/calc
 ## Lubuntu 20.04 LTS OS (uses a smaller window than Windows')
 
 <img src="https://github.com/usbong/calc-nw/blob/main/screenshots/usbongCalcNwLubuntu20Dot4-20261208T1218.png" width="60%" height="60%">
+
+## Mac OS Version 12 (uses a smaller window than Windows')
+
+<img src="https://github.com/usbong/calc-nw/blob/main/screenshots/nwUsbongCalcMacOS20261208.png" width="60%" height="60%">
 
 # Installation
 
@@ -27,15 +35,25 @@ Desktop version of the [Browser version](http://store.usbong.ph/server/calc/calc
 
 > On Linux via the Terminal, `./nw` 
 
-# Additional Note
+# Additional Notes
 
-We've also tested the app to run on Windows 7 Ultimate using `nwjs-sdk-v0.72.0-win-x64`, an earlier version of `NW.js`, as advised by Google AI:
+We've also tested the app to run on Windows 7 Ultimate 64-bit OS　using `nwjs-sdk-v0.72.0-win-x64`, an earlier version of `NW.js`, as advised by Google AI:
 
 > NW.js v0.72.0 is the last official version that supports Windows 7.
 
 https://dl.nwjs.io/v0.72.0/
 
 <img src="https://github.com/usbong/calc-nw/blob/main/screenshots/nwUsbongCalcWin7UltimateV20261208.png" width="60%" height="60%">
+
+## 
+
+A low-spec Windows 7 Ultimate 32-bit OS with the following details could also run `NW.js` and `Usbong Calc`; however, opening the application requires at least 20 seconds, similar to opening a new Firefox Browser.
+
+> Processor: Intel Core(TM) Solo CPU U1400 @ 1.20GHz 1.20 GHz
+
+> Installed Memory (RAM): 1.00 GB
+
+<img src="https://github.com/usbong/calc-nw/blob/main/screenshots/nwUsbongCalcWithTaskManagerAbout114MBMemoryUsed20261209.png" width="100%" height="100%">
 
 # Helpful Resources
 
