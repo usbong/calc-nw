@@ -28,12 +28,14 @@ We've since increased the width and height dimensions to 1.25x!!
 
 4) Extract the zip file. 
 
-5) Transfer the contents of the `nwjs-sdk-v` folder to its `NW.js SDK` equivalent whose `v` in `nwjs-sdk-v` would indicate its version. As of this writing, we've tested the following to work successfully: `nwjs-sdk-v0.121.0-win-x64.zip` and `nwjs-sdk-v0.121.0-linux-x64.tar.gz`
+5) Transfer the contents of the `nwjs-sdk-v` folder to its `NW.js SDK` equivalent whose `v` in `nwjs-sdk-v` would indicate its version. As of this writing, we've tested the following to work successfully: `nwjs-sdk-v0.121.0-win-x64.zip`, `nwjs-sdk-v0.121.0-linux-x64.tar.gz` and `nwjs-sdk-v0.113.0-osx-x64.zip (Mac OS Version 12)`
 
 6) Inside the `NW.js SDK`'s `nwjs-sdk-v` folder:
 > On Windows, run `nw.exe`
 
 > On Linux via the Terminal, `./nw` 
+
+> On Mac OS via the Terminal, `./nw` 
 
 # Additional Notes
 
